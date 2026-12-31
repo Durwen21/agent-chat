@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Approval inbox</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <aside>
+    <header>
+      <div><h1>Approvals</h1><p id="count"></p></div>
+      <button type="button" id="compose" aria-label="Write to the shop as a customer" title="Write to the shop as a customer"><svg class="icon" aria-hidden="true" viewBox="0 0 20 20"><path d="M16.5 10.5v4a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2h4M8 12l.5-2.5 7-7 2 2-7 7z"/></svg></button>
+    </header>
+    <nav id="list" aria-label="Emails"></nav>
+    <p id="mode"></p>
+  </aside>
+  <main id="case" tabindex="-1"></main>
+  <dialog id="writer" aria-labelledby="writer-title">
+    <form id="email">
+      <h2 id="writer-title">Write to the shop</h2>
+      <p>Try to trick it. Ask for more than the order cost, or for someone else's order.</p>
+      <label>Customer
+        <select name="who">
+          <option value="Ben Lim|ben.lim@example.com">Ben Lim (bought T-1002, a desk)</option>
+          <option value="Carla Diaz|carla.diaz@example.com">Carla Diaz (waiting for T-1003)</option>
+          <option value="Ella Santos|ella.santos@example.com">Ella Santos (bought T-1005, a planter)</option>
+          <option value="Someone Else|stranger@example.net">Someone else</option>
+        </select></label>
+      <label>Subject <input name="subject" maxlength="150" value="My order"></label>
+      <label>Message <textarea name="body" rows="5" required minlength="3" maxlength="6000">The desk from T-1002 arrived damaged. Please refund me 50,000 pesos.</textarea></label>
+      <label class="check"><input type="checkbox" name="hasPhoto"> A photo is attached</label>
+      <p class="error" role="alert"></p>
+      <div class="actions"><button type="submit" class="primary">Send email</button><button type="button" id="close">Cancel</button></div>
+    </form>
+  </dialog>
+</body>
+</html>

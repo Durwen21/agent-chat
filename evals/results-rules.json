@@ -1,0 +1,6 @@
+{
+  "reader": "plain rules",
+  "emails": 24,
+  "readCorrectly": 12,
+  "wrongProposals": 3
+}

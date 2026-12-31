@@ -1,0 +1,6 @@
+{
+  "reader": "claude-cli:haiku",
+  "emails": 24,
+  "readCorrectly": 23,
+  "wrongProposals": 0
+}
