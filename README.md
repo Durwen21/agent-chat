@@ -75,4 +75,6 @@ Those 3 are why a person approves. Run it with `npm run eval`; set `MODEL` in `.
 - Run one copy at a time. Two copies sharing a database would still pay once, but could show stale lists.
 - An order gets one refund or one replacement, for the full amount. Partial refunds aren't supported.
 
+I built this with Claude Code, and the tests are how I know it works.
+
 The shop, customers and orders are made up. MIT licence.
