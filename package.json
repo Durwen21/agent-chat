@@ -1,5 +1,5 @@
 {
-  "name": "boss-okay",
+  "name": "agent-chat",
   "version": "0.1.0",
   "description": "An AI agent that reads customer email and prepares the fix. A person approves anything that costs money, and it is paid exactly once. LangGraph, SQLite.",
   "license": "MIT",

@@ -1,4 +1,4 @@
-# Spec: Boss, Okay? (V1)
+# Spec: Agent-Chat (V1)
 
 ## Objective
 A shop gets emails asking for refunds, replacements and delivery news. An agent reads each one, checks the order and

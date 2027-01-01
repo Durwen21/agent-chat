@@ -1,6 +1,4 @@
-# Boss, Okay?
-
-The question this AI agent has to ask before it spends any money.
+# Agent-Chat
 
 An AI agent that reads customer email, checks the order and prepares the fix.
 A person approves anything that costs money, and it is paid exactly once, even if the computer dies halfway.
