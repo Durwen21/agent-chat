@@ -89,7 +89,7 @@ if (process.argv[1] === import.meta.filename) {
   const [{ createAgent }, { loadModel }, { Provider }, { modelReader, ruleReader }, { addSamples }, { Shop }] = await Promise.all([
     import("./agent.ts"), import("./model.ts"), import("./provider.ts"), import("./reader.ts"), import("./sample.ts"), import("./shop.ts"),
   ]);
-  const dir = process.argv.includes("--fresh") ? mkdtempSync(path.join(tmpdir(), "approval-inbox-")) : "data";
+  const dir = process.argv.includes("--fresh") ? mkdtempSync(path.join(tmpdir(), "boss-okay-")) : "data";
   mkdirSync(dir, { recursive: true });
   const shop = new Shop(path.join(dir, "shop.db"));
   addSamples(shop);
